@@ -8,7 +8,7 @@ hide:
 # Main Page
 
 <div class="mp-banner" markdown>
-<p class="mp-welcome">Welcome to the Imperial Fists Archive</p>
+<p class="mp-welcome">Welcome to the [VII] Imperial Fists Discord Wiki</p>
 The record of the Chapter, its ranks, its laws and its deeds, kept for every brother of the Imperial Fists.
 </div>
 
@@ -17,7 +17,7 @@ The record of the Chapter, its ranks, its laws and its deeds, kept for every bro
 <div class="mp-panel" markdown>
 ## From the Chapter
 
-The **Imperial Fists** are a *Space Marine 2* milsim community founded in January 2026. The Chapter fields companies of battle-brothers under a full [chain of command](command/index.md), supported by five auxiliary divisions: the [Reclusiam](reclusiam.md), [Apothecarion](apothecarion.md), [Mechanicum](mechanicum.md), [Logisticiam](logisticiam.md) and [Librarius](librarius.md).
+The **Imperial Fists** are a *Space Marine 2* milsim community founded on January 5, 2026. The Chapter fields companies of battle-brothers under a full [chain of command](command/index.md), supported by five auxiliary divisions: the [Reclusiam](reclusiam.md), [Apothecarion](apothecarion.md), [Mechanicum](mechanicum.md), [Logisticiam](logisticiam.md) and [Librarius](librarius.md).
 
 Brothers advance through the [battleline ranks](battleline.md) by service, earning [Chapter Honors](chapter-honors.md) and Relics along the way.
 
