@@ -1,4 +1,4 @@
-# Settings for the phone image editor (Pages CMS, app.pagescms.org).
+# Settings for the phone editor (Pages CMS, app.pagescms.org): wiki pages and images.
 # Generated from the wiki's image slots. No need to edit by hand.
 media:
 - name: uploads
@@ -9,6 +9,24 @@ media:
   - image
   rename: random
 content:
+- name: wiki-pages
+  label: Wiki pages
+  type: collection
+  path: docs
+  subfolders: true
+  fields:
+  - name: title
+    label: Page title (only the Main Page uses this)
+    type: string
+  - name: hide
+    label: Hidden page parts (leave as is)
+    type: string
+    list: true
+  - name: body
+    label: Page text
+    type: code
+    options:
+      format: markdown
 - name: wiki-images
   label: Wiki images
   type: file

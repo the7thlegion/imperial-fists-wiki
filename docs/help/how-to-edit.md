@@ -5,18 +5,22 @@ From the Imperial Fists Archive
 
 The Archive is written in **Markdown**, a plain-text format. You do not need to know how to code. Every change you save is published to the site automatically within about two minutes.
 
-## Before you start
+## Editing a page from your phone or computer
 
-You need a GitHub account with edit access to the Archive. Ask the Chapter Master to add you.
+The easiest way is the **Archive editor** (Pages CMS), which works in any browser:
 
-## Editing a page
+1. Open **[app.pagescms.org](https://app.pagescms.org)** and sign in. On a phone, use **Add to Home Screen** so it opens like an app.
+2. Open the **imperial-fists-wiki** project, then **Wiki pages**.
+3. Open the folder and page you want, for example **divisions**, then **reclusiam.md**.
+4. Change the text in the **Page text** box and tap **Save**.
 
-1. Open the page on the Archive.
-2. Click the **pencil icon** at the top right of the article.
-3. GitHub opens the page's text. Make your changes.
-4. Click **Commit changes**, write a short note about what you changed, and confirm.
+The site rebuilds itself. Refresh after about two minutes to see your change. Leave the **Page title** and **Hidden page parts** boxes alone; only the Main Page uses them.
 
-The site rebuilds itself. Refresh after a couple of minutes to see your change.
+Officers can be invited by email under **Collaborators** in the editor, with no GitHub account needed.
+
+### Editing on GitHub instead
+
+The **pencil icon** at the top right of every article opens the page on GitHub. That works too, for anyone with a GitHub account and edit access: make your change and click **Commit changes**.
 
 ## Formatting
 
