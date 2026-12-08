@@ -1,3 +1,5 @@
+---
+---
 # History of the Chapter
 
 From the Imperial Fists Archive
@@ -20,12 +22,12 @@ The Chapter banner
 | **Founder** | [Caenis Vetano](caenis-vetano.md) |
 | **Game** | Space Marine 2 |
 | **Type** | Milsim community |
-| **Members** | 950+ (October 2026) |
+| **Members** | 975+ (December 2026) |
 | **Age requirement** | 16+ |
 | **Platform** | Discord |
 </div>
 
-The **Imperial Fists** community was founded in January 2026 by [Caenis Vetano](caenis-vetano.md), who had built and run Warhammer 40,000 communities on Discord since early 2025.
+The **Imperial Fists** community was founded in January 2026 by [Caenis Vetano](caenis-vetano.md).
 
 ## Founding
 
