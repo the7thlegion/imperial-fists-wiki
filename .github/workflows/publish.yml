@@ -1,0 +1,54 @@
+name: Publish wiki
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: pages
+        uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fill in the site address and repository automatically
+        run: |
+          sed -i "s#^site_url:.*#site_url: ${{ steps.pages.outputs.base_url }}/#" mkdocs.yml
+          sed -i "s#^repo_url:.*#repo_url: https://github.com/${{ github.repository }}#" mkdocs.yml
+      - name: Place images from the phone editor
+        run: python tools/apply_images.py
+      - run: mkdocs build
+      - name: Keep the custom domain, if one is set
+        run: |
+          host="${{ steps.pages.outputs.host }}"
+          case "$host" in
+            ""|*.github.io) echo "No custom domain" ;;
+            *) echo "$host" > site/CNAME ; echo "Custom domain: $host" ;;
+          esac
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

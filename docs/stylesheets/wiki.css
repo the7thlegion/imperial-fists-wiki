@@ -1,0 +1,312 @@
+/* ============================================================
+   Imperial Fists Archive - Wikipedia-style look
+   You do not need to edit this file to write pages.
+   ============================================================ */
+
+/* ---------- Colours ---------- */
+:root {
+  --if-gold: #e8b100;
+  --if-gold-soft: #fff6d6;
+  --if-black: #141414;
+  --wiki-border: #a2a9b1;
+  --wiki-panel: #f8f9fa;
+  --wiki-link: #3366cc;
+  --wiki-link-visited: #6b4ba1;
+}
+
+[data-md-color-primary="custom"] {
+  --md-primary-fg-color: var(--if-black);
+  --md-primary-fg-color--light: #2a2a2a;
+  --md-primary-fg-color--dark: #000000;
+  --md-primary-bg-color: var(--if-gold);
+  --md-primary-bg-color--light: #f5d466;
+}
+[data-md-color-accent="custom"] {
+  --md-accent-fg-color: var(--if-gold);
+  --md-accent-fg-color--transparent: rgba(232, 177, 0, 0.12);
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: var(--wiki-link);
+}
+[data-md-color-scheme="slate"] {
+  --wiki-border: #54595d;
+  --wiki-panel: #1f2125;
+  --if-gold-soft: #2e2a1a;
+  --md-typeset-a-color: #88a3e8;
+  --md-default-bg-color: #16171a;
+}
+
+/* Tabs bar under the header */
+.md-tabs { background-color: #1f1f1f; }
+.md-tabs__link { color: #e6e6e6; opacity: 0.85; }
+.md-tabs__link--active, .md-tabs__link:hover { color: var(--if-gold); opacity: 1; }
+
+/* ---------- Headings: Wikipedia style ---------- */
+.md-typeset h1,
+.md-typeset h2 {
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-weight: 400;
+  color: var(--md-default-fg-color);
+}
+.md-typeset h1 {
+  font-size: 2.1em;
+  margin-bottom: 0.4em;
+  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--wiki-border);
+}
+.md-typeset h2 {
+  font-size: 1.55em;
+  margin-top: 1.6em;
+  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--wiki-border);
+}
+.md-typeset h3 { font-size: 1.15em; font-weight: 700; }
+
+.md-typeset a:visited { color: var(--wiki-link-visited); }
+[data-md-color-scheme="slate"] .md-typeset a:visited { color: #b49be0; }
+
+/* "From the Imperial Fists Archive" line under the title */
+.md-typeset .tagline {
+  margin-top: -0.6em;
+  font-size: 0.8em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ---------- Hatnote: "For X, see Y." ---------- */
+.md-typeset .hatnote {
+  font-style: italic;
+  padding-left: 1.6em;
+  margin-bottom: 0.8em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ---------- Infobox (the box on the right) ---------- */
+.md-typeset .infobox {
+  float: right;
+  clear: right;
+  width: 21em;
+  margin: 0 0 1em 1.4em;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+.md-typeset .infobox .md-typeset__scrollwrap,
+.md-typeset .infobox .md-typeset__table { margin: 0; display: block; width: 100%; padding: 0; }
+.md-typeset .infobox table,
+.md-typeset .infobox table:not([class]) {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: inherit;
+  background: transparent;
+}
+.md-typeset .infobox thead { display: none; }
+.md-typeset .infobox table:not([class]) th,
+.md-typeset .infobox table:not([class]) td {
+  border: none;
+  padding: 0.25em 0.6em;
+  vertical-align: top;
+  background: transparent;
+}
+.md-typeset .infobox table:not([class]) tr:hover { background: transparent; box-shadow: none; }
+.md-typeset .infobox td:first-child { width: 42%; }
+.md-typeset .infobox p { margin: 0; }
+.md-typeset .infobox .infobox-title {
+  background: var(--if-black);
+  color: var(--if-gold);
+  text-align: center;
+  font-size: 1.15em;
+  font-weight: 700;
+  padding: 0.5em;
+}
+.md-typeset .infobox img {
+  display: block;
+  max-width: calc(100% - 1.2em);
+  height: auto;
+  margin: 0.6em auto 0.3em;
+}
+.md-typeset .infobox .infobox-caption {
+  text-align: center;
+  font-size: 0.92em;
+  padding: 0 0.6em 0.5em;
+}
+.md-typeset .infobox .infobox-header {
+  background: var(--if-gold-soft);
+  text-align: center;
+  font-weight: 700;
+  padding: 0.3em;
+  border-top: 1px solid var(--wiki-border);
+}
+
+/* ---------- Thumbnail images with captions ---------- */
+.md-typeset figure.thumb {
+  float: right;
+  clear: right;
+  width: 15em;
+  margin: 0.4em 0 1em 1.4em;
+  padding: 0.3em;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+}
+.md-typeset figure.thumb.left { float: left; margin: 0.4em 1.4em 1em 0; }
+.md-typeset figure.thumb img { width: 100%; height: auto; margin: 0; }
+.md-typeset figure.thumb figcaption {
+  font-size: 0.75rem;
+  text-align: left;
+  margin: 0.3em 0.2em 0.1em;
+  max-width: none;
+}
+
+/* ---------- Tables ("wikitable") ---------- */
+.md-typeset table:not([class]) {
+  border: 1px solid var(--wiki-border);
+  font-size: 0.78rem;
+}
+.md-typeset table:not([class]) th {
+  background: var(--if-gold-soft);
+  border: 1px solid var(--wiki-border);
+}
+.md-typeset table:not([class]) td { border: 1px solid var(--wiki-border); }
+
+/* ---------- Stub / notice box ---------- */
+.md-typeset .ambox {
+  clear: both;
+  border: 1px solid var(--wiki-border);
+  border-left: 6px solid var(--if-gold);
+  background: var(--wiki-panel);
+  padding: 0.5em 0.9em;
+  margin: 1em 0;
+  font-size: 0.78rem;
+}
+
+/* ---------- Navbox (links block at bottom of a page) ---------- */
+.md-typeset .navbox {
+  clear: both;
+  border: 1px solid var(--wiki-border);
+  margin-top: 2em;
+  font-size: 0.75rem;
+}
+.md-typeset .navbox-title {
+  background: var(--if-black);
+  color: var(--if-gold);
+  text-align: center;
+  font-weight: 700;
+  padding: 0.35em;
+}
+.md-typeset .navbox p { margin: 0; padding: 0.5em 0.8em; background: var(--wiki-panel); }
+
+/* ---------- Categories bar ---------- */
+.md-typeset .catlinks {
+  clear: both;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+  padding: 0.4em 0.8em;
+  margin-top: 1.5em;
+  font-size: 0.75rem;
+}
+
+/* ---------- Main Page panels ---------- */
+.md-typeset .mp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+  margin: 1em 0;
+}
+.md-typeset .mp-panel {
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+}
+.md-typeset .mp-panel h2 {
+  margin: 0;
+  padding: 0.3em 0.6em;
+  font-size: 1.05em;
+  font-family: inherit;
+  font-weight: 700;
+  border-bottom: 1px solid var(--wiki-border);
+  background: var(--if-gold-soft);
+}
+.md-typeset .mp-panel > *:not(h2) { margin-left: 0.8em; margin-right: 0.8em; }
+.md-typeset .mp-banner {
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+  text-align: center;
+  padding: 0.8em 1em;
+}
+.md-typeset .mp-banner p { margin: 0.2em 0; }
+.md-typeset .mp-banner .mp-welcome {
+  font-family: "Linux Libertine", "Georgia", serif;
+  font-size: 1.6em;
+}
+
+/* Footnotes appear under a "References" heading */
+.md-typeset .footnote { font-size: 0.75rem; clear: both; }
+.md-typeset .footnote > hr { display: none; }
+.md-typeset .footnote::before {
+  content: "References";
+  display: block;
+  font-family: "Linux Libertine", "Georgia", "Times New Roman", serif;
+  font-size: 1.55rem;
+  color: var(--md-default-fg-color);
+  border-bottom: 1px solid var(--wiki-border);
+  padding-bottom: 0.15em;
+  margin: 1.6em 0 0.6em;
+}
+
+/* ---------- Phones: stack boxes full width ---------- */
+@media screen and (max-width: 45em) {
+  .md-typeset .infobox,
+  .md-typeset figure.thumb,
+  .md-typeset figure.thumb.left {
+    float: none;
+    width: 100%;
+    margin: 0 0 1em 0;
+  }
+  .md-typeset .mp-grid { grid-template-columns: 1fr; }
+}
+
+/* Plain examples on the help pages */
+.md-typeset pre.example {
+  background: var(--md-code-bg-color);
+  padding: 0.7em 1em;
+  font-size: 0.8em;
+  overflow-x: auto;
+  border-radius: 0.1rem;
+}
+
+/* ---------- Uniform cards ---------- */
+.md-typeset .uniform-card {
+  display: flow-root;
+  margin-bottom: 1em;
+}
+.md-typeset .uniform-card figure.thumb { width: 13em; margin-top: 0; }
+.md-typeset .uniform-card .md-typeset__table { display: block; }
+.md-typeset .uniform-card table:not([class]) { display: table; }
+
+/* ---------- Image gallery (helmet guide) ---------- */
+.md-typeset .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5em, 1fr));
+  gap: 0.8em;
+  margin: 1em 0;
+}
+.md-typeset .gallery figure {
+  margin: 0;
+  padding: 0.3em;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+}
+.md-typeset .gallery img { width: 100%; height: auto; display: block; }
+.md-typeset .gallery figcaption {
+  font-size: 0.72rem;
+  margin: 0.3em 0 0.1em;
+  max-width: none;
+  text-align: center;
+}
+@media screen and (max-width: 45em) {
+  .md-typeset .uniform-card figure.thumb { width: 100%; max-width: 18em; margin: 0 auto 1em; float: none; }
+}

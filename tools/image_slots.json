@@ -1,0 +1,392 @@
+{
+  "battleline": {
+    "label": "Battleline uniforms",
+    "slots": [
+      {
+        "key": "scout",
+        "label": "Scout",
+        "path": "docs/images/uniforms/battleline/scout.png"
+      },
+      {
+        "key": "battle_brother",
+        "label": "Battle-Brother",
+        "path": "docs/images/uniforms/battleline/battle-brother.png"
+      },
+      {
+        "key": "specialist",
+        "label": "Specialist",
+        "path": "docs/images/uniforms/battleline/specialist.png"
+      },
+      {
+        "key": "corporus",
+        "label": "Corporus",
+        "path": "docs/images/uniforms/battleline/corporus.png"
+      },
+      {
+        "key": "siegebreaker",
+        "label": "Siegebreaker",
+        "path": "docs/images/uniforms/battleline/siegebreaker.png"
+      },
+      {
+        "key": "fire_team_leader",
+        "label": "Fire Team Leader",
+        "path": "docs/images/uniforms/battleline/fire-team-leader.png"
+      },
+      {
+        "key": "sergeant",
+        "label": "Sergeant",
+        "path": "docs/images/uniforms/battleline/sergeant.png"
+      },
+      {
+        "key": "castellan",
+        "label": "Castellan",
+        "path": "docs/images/uniforms/battleline/castellan.png"
+      },
+      {
+        "key": "lieutenant",
+        "label": "Lieutenant",
+        "path": "docs/images/uniforms/battleline/lieutenant.png"
+      },
+      {
+        "key": "captain",
+        "label": "Captain",
+        "path": "docs/images/uniforms/battleline/captain.png"
+      }
+    ]
+  },
+  "helmets": {
+    "label": "Battleline helmets",
+    "slots": [
+      {
+        "key": "helmet_enlisted",
+        "label": "Battle-Brother to Siegebreaker",
+        "path": "docs/images/uniforms/helmets/helmet-enlisted.png"
+      },
+      {
+        "key": "helmet_enlisted_veteran",
+        "label": "Veteran (enlisted)",
+        "path": "docs/images/uniforms/helmets/helmet-enlisted-veteran.png"
+      },
+      {
+        "key": "helmet_fire_team_leader",
+        "label": "Fire Team Leader",
+        "path": "docs/images/uniforms/helmets/helmet-fire-team-leader.png"
+      },
+      {
+        "key": "helmet_fire_team_leader_veteran",
+        "label": "Fire Team Leader (Veteran)",
+        "path": "docs/images/uniforms/helmets/helmet-fire-team-leader-veteran.png"
+      },
+      {
+        "key": "helmet_sergeant",
+        "label": "Sergeant",
+        "path": "docs/images/uniforms/helmets/helmet-sergeant.png"
+      },
+      {
+        "key": "helmet_sergeant_veteran",
+        "label": "Sergeant (Veteran)",
+        "path": "docs/images/uniforms/helmets/helmet-sergeant-veteran.png"
+      },
+      {
+        "key": "helmet_castellan",
+        "label": "Castellan",
+        "path": "docs/images/uniforms/helmets/helmet-castellan.png"
+      },
+      {
+        "key": "helmet_castellan_veteran",
+        "label": "Castellan (Veteran)",
+        "path": "docs/images/uniforms/helmets/helmet-castellan-veteran.png"
+      },
+      {
+        "key": "helmet_lieutenant",
+        "label": "Lieutenant",
+        "path": "docs/images/uniforms/helmets/helmet-lieutenant.png"
+      },
+      {
+        "key": "helmet_captain",
+        "label": "Captain",
+        "path": "docs/images/uniforms/helmets/helmet-captain.png"
+      }
+    ]
+  },
+  "command": {
+    "label": "Command uniforms",
+    "slots": [
+      {
+        "key": "chapter_equerry",
+        "label": "Chapter Equerry",
+        "path": "docs/images/uniforms/command/chapter-equerry.png"
+      },
+      {
+        "key": "lord_phalanx",
+        "label": "Lord Phalanx",
+        "path": "docs/images/uniforms/command/lord-phalanx.png"
+      },
+      {
+        "key": "chapter_master",
+        "label": "Chapter Master",
+        "path": "docs/images/uniforms/command/chapter-master.png"
+      }
+    ]
+  },
+  "reclusiam": {
+    "label": "Reclusiam uniforms",
+    "slots": [
+      {
+        "key": "judiciar",
+        "label": "Judiciar",
+        "path": "docs/images/uniforms/reclusiam/judiciar.png"
+      },
+      {
+        "key": "chaplain",
+        "label": "Chaplain",
+        "path": "docs/images/uniforms/reclusiam/chaplain.png"
+      },
+      {
+        "key": "senior_chaplain",
+        "label": "Senior Chaplain",
+        "path": "docs/images/uniforms/reclusiam/senior-chaplain.png"
+      },
+      {
+        "key": "reclusiarch",
+        "label": "Reclusiarch",
+        "path": "docs/images/uniforms/reclusiam/reclusiarch.png"
+      },
+      {
+        "key": "prelatarius",
+        "label": "Prelatarius",
+        "path": "docs/images/uniforms/reclusiam/prelatarius.png"
+      },
+      {
+        "key": "master_of_sanctity",
+        "label": "Master of Sanctity",
+        "path": "docs/images/uniforms/reclusiam/master-of-sanctity.png"
+      }
+    ]
+  },
+  "logisticiam": {
+    "label": "Logisticiam uniforms",
+    "slots": [
+      {
+        "key": "strategius",
+        "label": "Strategius",
+        "path": "docs/images/uniforms/logisticiam/strategius.png"
+      },
+      {
+        "key": "logistician",
+        "label": "Logistician",
+        "path": "docs/images/uniforms/logisticiam/logistician.png"
+      },
+      {
+        "key": "victualler",
+        "label": "Victualler",
+        "path": "docs/images/uniforms/logisticiam/victualler.png"
+      },
+      {
+        "key": "chief_logistician",
+        "label": "Chief Logistician",
+        "path": "docs/images/uniforms/logisticiam/chief-logistician.png"
+      }
+    ]
+  },
+  "librarius": {
+    "label": "Librarius uniforms",
+    "slots": [
+      {
+        "key": "lexicanum",
+        "label": "Lexicanum",
+        "path": "docs/images/uniforms/librarius/lexicanum.png"
+      },
+      {
+        "key": "codicier",
+        "label": "Codicier",
+        "path": "docs/images/uniforms/librarius/codicier.png"
+      },
+      {
+        "key": "epistolary",
+        "label": "Epistolary",
+        "path": "docs/images/uniforms/librarius/epistolary.png"
+      },
+      {
+        "key": "chief_librarian",
+        "label": "Chief Librarian",
+        "path": "docs/images/uniforms/librarius/chief-librarian.png"
+      }
+    ]
+  },
+  "mechanicum": {
+    "label": "Mechanicum uniforms",
+    "slots": [
+      {
+        "key": "tech_adept",
+        "label": "Tech Adept",
+        "path": "docs/images/uniforms/mechanicum/tech-adept.png"
+      },
+      {
+        "key": "techmarine",
+        "label": "Techmarine",
+        "path": "docs/images/uniforms/mechanicum/techmarine.png"
+      },
+      {
+        "key": "forge_captain",
+        "label": "Forge Captain",
+        "path": "docs/images/uniforms/mechanicum/forge-captain.png"
+      },
+      {
+        "key": "master_of_the_forge",
+        "label": "Master of the Forge",
+        "path": "docs/images/uniforms/mechanicum/master-of-the-forge.png"
+      }
+    ]
+  },
+  "apothecarion": {
+    "label": "Apothecarion uniforms",
+    "slots": [
+      {
+        "key": "helix_adept",
+        "label": "Helix Adept",
+        "path": "docs/images/uniforms/apothecarion/helix-adept.png"
+      },
+      {
+        "key": "apothecary",
+        "label": "Apothecary",
+        "path": "docs/images/uniforms/apothecarion/apothecary.png"
+      },
+      {
+        "key": "primus_medicae",
+        "label": "Primus Medicae",
+        "path": "docs/images/uniforms/apothecarion/primus-medicae.png"
+      },
+      {
+        "key": "chief_apothecary",
+        "label": "Chief Apothecary",
+        "path": "docs/images/uniforms/apothecarion/chief-apothecary.png"
+      }
+    ]
+  },
+  "templar_brethren": {
+    "label": "Templar Brethren uniforms",
+    "slots": [
+      {
+        "key": "aspirant_errant",
+        "label": "Aspirant-Errant",
+        "path": "docs/images/uniforms/templar-brethren/aspirant-errant.png"
+      },
+      {
+        "key": "sword_brother",
+        "label": "Sword Brother",
+        "path": "docs/images/uniforms/templar-brethren/sword-brother.png"
+      },
+      {
+        "key": "knight_vigilant",
+        "label": "Knight-Vigilant",
+        "path": "docs/images/uniforms/templar-brethren/knight-vigilant.png"
+      },
+      {
+        "key": "knight_consul",
+        "label": "Knight-Consul",
+        "path": "docs/images/uniforms/templar-brethren/knight-consul.png"
+      },
+      {
+        "key": "templar_captain",
+        "label": "Templar Captain",
+        "path": "docs/images/uniforms/templar-brethren/templar-captain.png"
+      },
+      {
+        "key": "master_of_the_brethren",
+        "label": "Master of the Brethren",
+        "path": "docs/images/uniforms/templar-brethren/master-of-the-brethren.png"
+      }
+    ]
+  },
+  "praetorians": {
+    "label": "Praetorian uniforms",
+    "slots": [
+      {
+        "key": "praetorian_initiate",
+        "label": "Praetorian Initiate",
+        "path": "docs/images/uniforms/praetorians/praetorian-initiate.png"
+      },
+      {
+        "key": "praetorian",
+        "label": "Praetorian",
+        "path": "docs/images/uniforms/praetorians/praetorian.png"
+      },
+      {
+        "key": "senior_praetorian",
+        "label": "Senior Praetorian",
+        "path": "docs/images/uniforms/praetorians/senior-praetorian.png"
+      },
+      {
+        "key": "praetorian_tribune",
+        "label": "Praetorian Tribune",
+        "path": "docs/images/uniforms/praetorians/praetorian-tribune.png"
+      },
+      {
+        "key": "lord_praetorian",
+        "label": "Lord Praetorian",
+        "path": "docs/images/uniforms/praetorians/lord-praetorian.png"
+      }
+    ]
+  },
+  "articles": {
+    "label": "Article images",
+    "slots": [
+      {
+        "key": "chapter_banner",
+        "label": "Chapter banner",
+        "path": "docs/images/articles/chapter-banner.png"
+      },
+      {
+        "key": "chapter_heraldry",
+        "label": "Chapter heraldry",
+        "path": "docs/images/articles/chapter-heraldry.png"
+      },
+      {
+        "key": "vetano_portrait",
+        "label": "Caenis Vetano portrait",
+        "path": "docs/images/articles/vetano-portrait.png"
+      },
+      {
+        "key": "reclusiam_insignia",
+        "label": "Reclusiam insignia",
+        "path": "docs/images/articles/reclusiam-insignia.png"
+      },
+      {
+        "key": "apothecarion_insignia",
+        "label": "Apothecarion insignia",
+        "path": "docs/images/articles/apothecarion-insignia.png"
+      },
+      {
+        "key": "mechanicum_insignia",
+        "label": "Mechanicum insignia",
+        "path": "docs/images/articles/mechanicum-insignia.png"
+      },
+      {
+        "key": "logisticiam_insignia",
+        "label": "Logisticiam insignia",
+        "path": "docs/images/articles/logisticiam-insignia.png"
+      },
+      {
+        "key": "librarius_insignia",
+        "label": "Librarius insignia",
+        "path": "docs/images/articles/librarius-insignia.png"
+      },
+      {
+        "key": "templar_brethren_heraldry",
+        "label": "Templar Brethren heraldry",
+        "path": "docs/images/articles/templar-brethren-heraldry.png"
+      }
+    ]
+  },
+  "general": {
+    "label": "General images",
+    "slots": [
+      {
+        "key": "formation",
+        "label": "Chapter formation",
+        "path": "docs/images/uniforms/formation.png"
+      }
+    ]
+  }
+}

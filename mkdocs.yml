@@ -1,0 +1,131 @@
+# ------------------------------------------------------------
+# Imperial Fists Wiki - site settings
+# You don't need to change anything here. The site address and repository
+# link below are filled in automatically every time the site publishes.
+# ------------------------------------------------------------
+
+site_name: Imperial Fists Archive
+site_description: The official wiki of the Imperial Fists, a Space Marine 2 milsim community.
+site_url: https://example.github.io/imperial-fists-wiki/
+
+repo_url: https://github.com/example/imperial-fists-wiki
+repo_name: Edit the Archive
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  logo: images/site-logo.svg
+  favicon: images/site-logo.svg
+  icon:
+    edit: material/pencil
+  font:
+    text: Source Sans 3
+    code: Source Code Pro
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - toc.follow
+
+extra_css:
+  - stylesheets/wiki.css
+
+plugins:
+  - search
+  - autolinks          # lets you link to any page by its file name, e.g. [Reclusiam](reclusiam.md)
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - footnotes
+  - admonition
+  - tables
+  - abbr
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.caret
+  - pymdownx.tilde
+  - toc:
+      permalink: true
+      title: Contents
+
+# ------------------------------------------------------------
+# Navigation - the order of pages in the menus.
+# When you add a new page, add a line for it here.
+# ------------------------------------------------------------
+nav:
+  - Main Page: index.md
+  - The Chapter:
+      - chapter/index.md
+      - History of the Chapter: chapter/history.md
+      - Lore of the Imperial Fists: chapter/lore.md
+      - Joining the Chapter: chapter/joining.md
+  - Command:
+      - command/index.md
+      - Caenis Vetano: command/caenis-vetano.md
+      - Chapter Equerries: command/chapter-equerries.md
+  - Ranks:
+      - ranks/index.md
+      - Battleline Ranks: ranks/battleline.md
+      - Praetorian Honor Guard: ranks/honor-guard.md
+  - Uniforms:
+      - uniforms/index.md
+      - Battleline: uniforms/uniforms-battleline.md
+      - Command: uniforms/uniforms-command.md
+      - Reclusiam: uniforms/uniforms-reclusiam.md
+      - Logisticiam: uniforms/uniforms-logisticiam.md
+      - Librarius: uniforms/uniforms-librarius.md
+      - Mechanicum: uniforms/uniforms-mechanicum.md
+      - Apothecarion: uniforms/uniforms-apothecarion.md
+      - Templar Brethren: uniforms/uniforms-templar-brethren.md
+      - Praetorian Honor Guard: uniforms/uniforms-praetorians.md
+  - Companies:
+      - companies/index.md
+      - Tenth Company: companies/tenth-company.md
+      - Reserve Company: companies/reserve-company.md
+  - Divisions:
+      - divisions/index.md
+      - Reclusiam: divisions/reclusiam.md
+      - Apothecarion: divisions/apothecarion.md
+      - Mechanicum: divisions/mechanicum.md
+      - Logisticiam: divisions/logisticiam.md
+      - Librarius: divisions/librarius.md
+      - Order of the Templar Brethren: divisions/templar-brethren.md
+      - Deathwatch: divisions/deathwatch.md
+  - Regulations:
+      - regulations/index.md
+      - Codex Astartes: regulations/codex-astartes.md
+      - Phalanx Accord: regulations/phalanx-accord.md
+  - Honors:
+      - honors/index.md
+      - Challenges, Missions and Tribulations: honors/challenges-missions-tribulations.md
+      - Chapter Honors: honors/chapter-honors.md
+  - Operations:
+      - operations/index.md
+      - Successor Sunday: operations/successor-sunday.md
+  - Help:
+      - help/index.md
+      - How to Edit: help/how-to-edit.md
+      - Page Templates: help/templates.md

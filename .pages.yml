@@ -1,0 +1,262 @@
+# Settings for the phone image editor (Pages CMS, app.pagescms.org).
+# Generated from the wiki's image slots. No need to edit by hand.
+media:
+- name: uploads
+  label: Uploaded images
+  input: docs/images/uploads
+  output: /images/uploads
+  categories:
+  - image
+  rename: random
+content:
+- name: wiki-images
+  label: Wiki images
+  type: file
+  path: wiki-images.yml
+  fields:
+  - name: battleline
+    label: Battleline uniforms
+    type: object
+    fields:
+    - name: scout
+      label: Scout
+      type: image
+    - name: battle_brother
+      label: Battle-Brother
+      type: image
+    - name: specialist
+      label: Specialist
+      type: image
+    - name: corporus
+      label: Corporus
+      type: image
+    - name: siegebreaker
+      label: Siegebreaker
+      type: image
+    - name: fire_team_leader
+      label: Fire Team Leader
+      type: image
+    - name: sergeant
+      label: Sergeant
+      type: image
+    - name: castellan
+      label: Castellan
+      type: image
+    - name: lieutenant
+      label: Lieutenant
+      type: image
+    - name: captain
+      label: Captain
+      type: image
+  - name: helmets
+    label: Battleline helmets
+    type: object
+    fields:
+    - name: helmet_enlisted
+      label: Battle-Brother to Siegebreaker
+      type: image
+    - name: helmet_enlisted_veteran
+      label: Veteran (enlisted)
+      type: image
+    - name: helmet_fire_team_leader
+      label: Fire Team Leader
+      type: image
+    - name: helmet_fire_team_leader_veteran
+      label: Fire Team Leader (Veteran)
+      type: image
+    - name: helmet_sergeant
+      label: Sergeant
+      type: image
+    - name: helmet_sergeant_veteran
+      label: Sergeant (Veteran)
+      type: image
+    - name: helmet_castellan
+      label: Castellan
+      type: image
+    - name: helmet_castellan_veteran
+      label: Castellan (Veteran)
+      type: image
+    - name: helmet_lieutenant
+      label: Lieutenant
+      type: image
+    - name: helmet_captain
+      label: Captain
+      type: image
+  - name: command
+    label: Command uniforms
+    type: object
+    fields:
+    - name: chapter_equerry
+      label: Chapter Equerry
+      type: image
+    - name: lord_phalanx
+      label: Lord Phalanx
+      type: image
+    - name: chapter_master
+      label: Chapter Master
+      type: image
+  - name: reclusiam
+    label: Reclusiam uniforms
+    type: object
+    fields:
+    - name: judiciar
+      label: Judiciar
+      type: image
+    - name: chaplain
+      label: Chaplain
+      type: image
+    - name: senior_chaplain
+      label: Senior Chaplain
+      type: image
+    - name: reclusiarch
+      label: Reclusiarch
+      type: image
+    - name: prelatarius
+      label: Prelatarius
+      type: image
+    - name: master_of_sanctity
+      label: Master of Sanctity
+      type: image
+  - name: logisticiam
+    label: Logisticiam uniforms
+    type: object
+    fields:
+    - name: strategius
+      label: Strategius
+      type: image
+    - name: logistician
+      label: Logistician
+      type: image
+    - name: victualler
+      label: Victualler
+      type: image
+    - name: chief_logistician
+      label: Chief Logistician
+      type: image
+  - name: librarius
+    label: Librarius uniforms
+    type: object
+    fields:
+    - name: lexicanum
+      label: Lexicanum
+      type: image
+    - name: codicier
+      label: Codicier
+      type: image
+    - name: epistolary
+      label: Epistolary
+      type: image
+    - name: chief_librarian
+      label: Chief Librarian
+      type: image
+  - name: mechanicum
+    label: Mechanicum uniforms
+    type: object
+    fields:
+    - name: tech_adept
+      label: Tech Adept
+      type: image
+    - name: techmarine
+      label: Techmarine
+      type: image
+    - name: forge_captain
+      label: Forge Captain
+      type: image
+    - name: master_of_the_forge
+      label: Master of the Forge
+      type: image
+  - name: apothecarion
+    label: Apothecarion uniforms
+    type: object
+    fields:
+    - name: helix_adept
+      label: Helix Adept
+      type: image
+    - name: apothecary
+      label: Apothecary
+      type: image
+    - name: primus_medicae
+      label: Primus Medicae
+      type: image
+    - name: chief_apothecary
+      label: Chief Apothecary
+      type: image
+  - name: templar_brethren
+    label: Templar Brethren uniforms
+    type: object
+    fields:
+    - name: aspirant_errant
+      label: Aspirant-Errant
+      type: image
+    - name: sword_brother
+      label: Sword Brother
+      type: image
+    - name: knight_vigilant
+      label: Knight-Vigilant
+      type: image
+    - name: knight_consul
+      label: Knight-Consul
+      type: image
+    - name: templar_captain
+      label: Templar Captain
+      type: image
+    - name: master_of_the_brethren
+      label: Master of the Brethren
+      type: image
+  - name: praetorians
+    label: Praetorian uniforms
+    type: object
+    fields:
+    - name: praetorian_initiate
+      label: Praetorian Initiate
+      type: image
+    - name: praetorian
+      label: Praetorian
+      type: image
+    - name: senior_praetorian
+      label: Senior Praetorian
+      type: image
+    - name: praetorian_tribune
+      label: Praetorian Tribune
+      type: image
+    - name: lord_praetorian
+      label: Lord Praetorian
+      type: image
+  - name: articles
+    label: Article images
+    type: object
+    fields:
+    - name: chapter_banner
+      label: Chapter banner
+      type: image
+    - name: chapter_heraldry
+      label: Chapter heraldry
+      type: image
+    - name: vetano_portrait
+      label: Caenis Vetano portrait
+      type: image
+    - name: reclusiam_insignia
+      label: Reclusiam insignia
+      type: image
+    - name: apothecarion_insignia
+      label: Apothecarion insignia
+      type: image
+    - name: mechanicum_insignia
+      label: Mechanicum insignia
+      type: image
+    - name: logisticiam_insignia
+      label: Logisticiam insignia
+      type: image
+    - name: librarius_insignia
+      label: Librarius insignia
+      type: image
+    - name: templar_brethren_heraldry
+      label: Templar Brethren heraldry
+      type: image
+  - name: general
+    label: General images
+    type: object
+    fields:
+    - name: formation
+      label: Chapter formation
+      type: image
