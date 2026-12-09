@@ -54,7 +54,7 @@ Brothers advance through the [battleline ranks](battleline.md) by service, earni
 |---|---|
 | [The Chapter](chapter/index.md) | History of the community and the lore of the Imperial Fists |
 | [Command](command/index.md) | Chapter Master, Lord Phalanx, Equerries and senior officers |
-| [Ranks](ranks/index.md) | Battleline and Praetorian Honor Guard rank ladders |
+| [Ranks](ranks/index.md) | A comprehensive list of rank ladders |
 | [Companies](companies/index.md) | First through Sixth, Tenth and Reserve Companies |
 | [Divisions](divisions/index.md) | Reclusiam, Apothecarion, Mechanicum, Logisticiam, Librarius, Templar Brethren, Deathwatch |
 | [Uniforms](uniforms/index.md) | Armor tiers, helmet guide, and uniforms for every rank and division |
