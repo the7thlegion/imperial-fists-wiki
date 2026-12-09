@@ -4,7 +4,6 @@ hide:
   - toc
   - navigation
 ---
-
 # Main Page
 
 <div class="mp-banner" markdown>
@@ -36,17 +35,7 @@ Brothers advance through the [battleline ranks](battleline.md) by service, earni
 </div>
 
 <div class="mp-panel" markdown>
-## Did you know...
-
-- ...that the Chapter's Scouts all belong to the [Tenth Company](tenth-company.md) until placement?
-- ...that completing all seven [Tribulations](challenges-missions-tribulations.md) earns the title *Victrix Perpetuus*?
-- ...that the Chapter Master, [Caenis Vetano](caenis-vetano.md), once served as High Chaplain?
-- ...that a Techmarine must publish [five guides](mechanicum.md#ranks) before promotion?
-- ...that the [Prelatarius](reclusiam.md#prelatarius) is Keeper of the Pain Glove?
-</div>
-
-<div class="mp-panel" markdown>
-## Chapter command
+## Chapter Command
 
 - **Chapter Master:** [Caenis Vetano](caenis-vetano.md)
 - **Lord Phalanx:** *to be added*
