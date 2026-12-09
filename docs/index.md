@@ -61,5 +61,3 @@ Brothers advance through the [battleline ranks](battleline.md) by service, earni
 | [Regulations](regulations/index.md) | Codex Astartes, Phalanx Accord, joining the Chapter |
 | [Honors](honors/index.md) | Challenges, Missions, Tribulations, Chapter Honors, milestones and Relics |
 | [Operations](operations/index.md) | Events, campaigns and recurring operations |
-
-*Want to add to the Archive? See [How to Edit](how-to-edit.md).*
