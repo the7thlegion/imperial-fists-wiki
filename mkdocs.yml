@@ -1,24 +1,19 @@
 # ------------------------------------------------------------
 # Imperial Fists Wiki - site settings
-# You don't need to change anything here. The site address and repository
-# link below are filled in automatically every time the site publishes.
+# You don't need to change anything here. The site address below is
+# filled in automatically every time the site publishes.
 # ------------------------------------------------------------
 
 site_name: Imperial Fists Archive
 site_description: The official wiki of the Imperial Fists, a Space Marine 2 milsim community.
-site_url: https://example.github.io/imperial-fists-wiki/
+site_url: https://theseventhlegion.com/
 
-repo_url: https://github.com/example/imperial-fists-wiki
-repo_name: Edit the Archive
-edit_uri: edit/main/docs/
 
 theme:
   name: material
   language: en
   logo: images/site-logo.svg
   favicon: images/site-logo.svg
-  icon:
-    edit: material/pencil
   font:
     text: Source Sans 3
     code: Source Code Pro
@@ -45,8 +40,10 @@ theme:
     - navigation.footer
     - search.suggest
     - search.highlight
-    - content.action.edit
     - toc.follow
+
+extra:
+  generator: false        # hides the "Made with Material for MkDocs" footer link
 
 extra_css:
   - stylesheets/wiki.css
