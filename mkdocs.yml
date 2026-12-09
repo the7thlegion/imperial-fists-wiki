@@ -122,7 +122,3 @@ nav:
   - Operations:
       - operations/index.md
       - Successor Sunday: operations/successor-sunday.md
-  - Help:
-      - help/index.md
-      - How to Edit: help/how-to-edit.md
-      - Page Templates: help/templates.md

@@ -60,8 +60,4 @@ No brother may wear the markings of an office they do not hold. Reserved insigni
 
 *If "Wear What You Want" Wednesdays are adopted, add them here: any Chapter's livery and cosmetics, with rank armor limits, earned Relics and reserved insignia still in force.*
 
-## Adding screenshots
-
-Every uniform picture can be added from a phone. Each placeholder says where to find its slot in the image editor, for example **Reclusiam uniforms > Chaplain**. See [Adding images from your phone](how-to-edit.md#uniform-screenshots).
-
 <div class="catlinks">Categories: Uniforms · Regulations</div>

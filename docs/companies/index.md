@@ -30,8 +30,6 @@ The [Order of the Templar Brethren](templar-brethren.md) serves within the First
 | [Tenth Company](tenth-company.md) | *To be added* | Scouts |
 | [Reserve Company](reserve-company.md) | n/a | Inactive members |
 
-*Each company can have its own article. Copy the company template from [Page Templates](templates.md).*
-
 ## Transfers
 
 *Describe how a brother transfers between companies.*

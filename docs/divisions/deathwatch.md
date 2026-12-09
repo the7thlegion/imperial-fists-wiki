@@ -19,7 +19,4 @@ Brothers of the Imperial Fists may be seconded to the **Deathwatch**. Deathwatch
 
 *Describe how brothers are selected for the Deathwatch, and what they do while seconded.*
 
-!!! note "Stub"
-    This article is a stub. You can help the Archive by [expanding it](how-to-edit.md).
-
 <div class="catlinks">Categories: Divisions · Deathwatch</div>
